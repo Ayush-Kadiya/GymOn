@@ -1,5 +1,7 @@
 # 🏋️ GymOn - Fitness Community Platform
 
+**🚀 Live Preview: [https://ironvault-gym-rag1.arcada.app/](https://ironvault-gym-rag1.arcada.app/)**
+
 A comprehensive full-stack fitness community application built with modern web technologies. Connect with fellow fitness enthusiasts, track your workouts, share progress, and achieve your health goals together.
 
 ## ✨ Features
@@ -117,7 +119,7 @@ GymOn/
 
 ## 📝 License & Copyright
 
-© 2024 [ayush-kadiya](https://github.com/ayush-kadiya). All rights reserved.
+© 2026 [ayush-kadiya](https://github.com/ayush-kadiya). All rights reserved.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
